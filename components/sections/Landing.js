@@ -17,7 +17,7 @@ const Landing = () => {
         
         {/* Content positioned above the ellipse */}
         <div className='relative z-10 flex flex-col items-center justify-center gap-6 h-auto pt-32 px-4 sm:px-6'>
-            <p className='text-sm text-[#F17463]'>For fast moving engineering teams.</p>
+            <p className='text-sm text-[#F17463]'>Protest to Prototype.</p>
             <h1 className='text-4xl sm:text-5xl md:text-6xl text-center'>
                 Connecting Citizens With <br className='hidden sm:block'/> 
                 Their Local <span className='text-[#F17463]'>Government</span>
